@@ -1,42 +1,52 @@
 # 👋 Hi, I'm Miguel Angel!
 
-## 👨‍💻 Mechatronic Engineer | Aspiring Full Stack Developer
+## Mechatronic Engineer | Software Developer | Data Analyst
 
-I'm a Mechatronic Engineer learning software development to become a true full stack developer. I love building things that combine mechanics, electronics, and code.
+## 🚀 About Me
 
-### 🚀 Tech Stack
-- **Languages:**
-  - 🐍 Python
-  - 🐘 SQL
-  - 🌐 HTML
-  - 🎨 CSS
-  - ⚡️ JavaScript
-- **Learning:** Web development, desktop apps, microcontrollers, and AI (hope to build something cool soon!)
+I break down complex problems and turn them into scalable, automated systems. With a background in mechatronics, I approach software like real engineering — understanding how things work, connect, and scale.
 
-### 🤖 Interests
-- **AI & Software Development:** Fascinated by artificial intelligence and passionate about creating web, desktop, and embedded applications.
-- **Mechanics & Electricity:** Structures, machines, industrial automation, substations, control systems, robotics, illumination.
-- **Physics:** Thermodynamics, electromagnetism, relativity, quantum physics—love exploring these worlds!
-- **Philosophy & Literature:** Enjoy philosophizing and reading. Favorite books:
-  - _Cien años de Soledad_ by Gabriel García Márquez
-  - _La Peste_ by Albert Camus
-  - _海辺のカフカ (Kafka on the Shore)_ by Haruki Murakami
+I focus on **backend, AI, data engineering, and automation**, building systems that are reliable, efficient, and replace manual work with solutions that just work.
 
-### 🌍 Fun Facts
-- Football lover (the real football ⚽️)
-- Native Caribbean Colombian Spanish speaker, fluent in English
-- Caribbean music enthusiast: reggaeton, champeta, salsa, vallenato—and dancing to them!
-- Pokemon and Dragon Ball fan 🐉
-- Always up for a good philosophical debate
+## 🛠️ Technical Arsenal
+
+<p align="center">
+  <!-- Backend (Python) -->
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <!-- Frontend -->
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <!-- Backend (Node) -->
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <!-- Data / ML -->
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+  <!-- Databases -->
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <!-- DevOps / Infra -->
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="CI/CD" />
+</p>
+
+## 🌍 Beyond the Screen
+I’m a Caribbean soul with a global mindset. When I’m not coding, you’ll likely find me:
+- **Living:** Listening and dancing to salsa, reggaeton, vallenato or champeta. 🎶
+- **Playing:** Watching the "real" football ⚽️ (Junior manda) or getting lost in retro games and anime  like Pokemon or Dragon Ball.
+- **Consuming:** Devouring books—starting with *Cien años de Soledad*, followed by Camus and Murakami. 📖
+- **Exploring:** Diving into the worlds of physics, thermodynamics, electromagnetism, and the latest in AI tech.
+- **Connecting:** Always up for deep, authentic, and philosophical conversations.
 
 > “...Era todavía demasiado joven para saber que: la memoria del corazón elimina los malos recuerdos y magnifica los buenos, y que gracias a ese artificio logramos sobrellevar el pasado.”  
 > — Gabriel García Márquez
 
----
+## 📬 Let's Build Something
 
-### 📬 Contact
+Currently available for high-impact consulting and open to joining innovative international teams.
 
-- Email: elimge@outlook.com
-
-Feel free to connect, collaborate, or just say hi!
-
+- 📧 **Email:** elimge@outlook.com
